@@ -1,0 +1,13 @@
+# Bỏ qua dữ liệu thô và dữ liệu đã xử lý
+data/*.csv
+data/*.zip
+data/*.xlsx
+!data/README.md
+
+# Bỏ qua các file mô hình nặng và file tạm của Python/Jupyter
+models/*.joblib
+models/*.pkl
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.env
